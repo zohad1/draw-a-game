@@ -1,0 +1,23 @@
+.pen {
+  display: block;
+  width: 100%;
+  filter: drop-shadow(0 3px 2px rgb(96 62 0 / 0.35));
+}
+.barrel {
+  fill: var(--paper);
+}
+.ink {
+  fill: currentColor;
+}
+.dark {
+  color: var(--ink);
+}
+.red {
+  color: var(--red);
+}
+.green {
+  color: var(--green);
+}
+.blue {
+  color: var(--blue);
+}

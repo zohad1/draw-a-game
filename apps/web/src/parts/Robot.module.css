@@ -1,0 +1,40 @@
+.robot {
+  display: grid;
+  grid-template-columns: 4.5rem 1fr;
+  gap: 0.75rem;
+  align-items: start;
+}
+.robot svg {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 4.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.robot .head {
+  fill: var(--paper);
+}
+.robot .eyes {
+  stroke-width: 7;
+}
+.robot p {
+  padding-top: 0.6rem;
+  font-size: 1.125rem;
+  line-height: 1.4;
+}
+.busy {
+  animation: think 0.7s ease-in-out infinite alternate;
+}
+@keyframes think {
+  from {
+    rotate: -5deg;
+  }
+  to {
+    rotate: 5deg;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .busy {
+    animation: none;
+  }
+}
