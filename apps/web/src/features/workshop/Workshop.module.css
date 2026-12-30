@@ -1,0 +1,73 @@
+.workshop {
+  display: grid;
+  gap: 1.75rem;
+  max-width: 88rem;
+  margin: auto;
+  padding: 1rem clamp(1rem, 3vw, 2.5rem) 3rem;
+}
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 2rem;
+  align-items: center;
+}
+.name {
+  flex: 1 1 16rem;
+}
+.name input {
+  width: 100%;
+  max-width: 26ch;
+  padding: 0.25rem 0;
+  border: 0;
+  border-bottom: 3px solid rgb(38 37 43 / 0.75);
+  background: none;
+  font: 800 clamp(1.5rem, 1.2rem + 1.4vw, 2.1rem) / 1.2 var(--hand);
+}
+.name input::placeholder {
+  color: #5b4500;
+  opacity: 1;
+}
+.table {
+  display: grid;
+  gap: 2rem;
+  align-items: start;
+}
+.side {
+  display: grid;
+  gap: 1.5rem;
+}
+.corners {
+  justify-self: start;
+}
+.playing {
+  display: grid;
+  gap: 1.25rem;
+  padding: 0.75rem clamp(0.75rem, 3vw, 2.5rem);
+}
+.check {
+  display: inline-flex;
+  gap: 0.5rem;
+  align-items: center;
+  min-height: 2.75rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+.check input {
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: var(--ink);
+}
+.keys {
+  margin-left: auto;
+}
+@media (min-width: 62rem) {
+  .table {
+    grid-template-columns: minmax(0, 1fr) 23rem;
+    gap: 3rem;
+  }
+}
+@media (pointer: coarse), (max-width: 45rem) {
+  .keys {
+    display: none;
+  }
+}

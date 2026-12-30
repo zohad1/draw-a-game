@@ -1,0 +1,39 @@
+.kinds {
+  display: grid;
+  gap: 1rem;
+  justify-items: start;
+}
+.kinds fieldset {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 0 1rem;
+  width: 100%;
+}
+.kinds legend {
+  margin-bottom: 0.5rem;
+  font: 800 1.6rem / 1.1 var(--hand);
+}
+.kinds label {
+  display: flex;
+  gap: 0.75rem;
+  align-items: baseline;
+  padding: 0.4rem 0;
+  cursor: pointer;
+  line-height: 1.35;
+}
+.kinds input {
+  flex: none;
+  width: 1.15rem;
+  height: 1.15rem;
+  margin: 0;
+  accent-color: var(--ink);
+  translate: 0 0.15rem;
+}
+.kinds strong {
+  display: block;
+}
+@media (min-width: 62rem) {
+  .kinds fieldset {
+    grid-template-columns: 1fr;
+  }
+}

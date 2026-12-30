@@ -1,0 +1,88 @@
+.home {
+  display: grid;
+  gap: clamp(3rem, 7vw, 5.5rem);
+  max-width: 82rem;
+  margin: auto;
+  padding: clamp(1.25rem, 4vw, 3.5rem);
+  overflow-x: clip;
+}
+.first {
+  display: grid;
+  gap: 2.25rem;
+  align-items: center;
+}
+.words {
+  display: grid;
+  gap: 1.25rem;
+}
+.words h1 {
+  font-size: clamp(2.9rem, 1.6rem + 5vw, 5.6rem);
+  font-weight: 850;
+  line-height: 0.98;
+}
+.words p {
+  max-width: 34ch;
+  font-size: 1.25rem;
+  line-height: 1.45;
+}
+.words .trouble {
+  padding: 0.6rem 1rem;
+  background: var(--paper);
+  border-radius: 0.5rem;
+  color: var(--red);
+  font-size: 1.0625rem;
+  font-weight: 650;
+}
+.example {
+  min-width: 0;
+}
+.empty {
+  aspect-ratio: 1200 / 848;
+  background: var(--paper);
+  border-radius: 3px;
+}
+.under {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 1.25rem;
+  align-items: center;
+  margin-top: 0.75rem;
+}
+.pens {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem clamp(1.25rem, 3vw, 2.5rem);
+  margin-top: 1.5rem;
+}
+.pens p {
+  margin-top: 0.6rem;
+  font-size: 1.125rem;
+}
+.pens li:nth-child(odd) svg {
+  rotate: -2deg;
+}
+.pens li:nth-child(even) svg {
+  rotate: 1.5deg;
+}
+.pens strong {
+  font-family: var(--hand);
+}
+.tip {
+  max-width: 62ch;
+  margin-top: 1.5rem;
+}
+.foot {
+  max-width: 62ch;
+}
+@media (min-width: 62rem) {
+  .pens {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .first {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: 3.5rem;
+  }
+  .example {
+    rotate: 1deg;
+  }
+}
