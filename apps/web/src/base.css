@@ -1,0 +1,137 @@
+@import "@fontsource-variable/grandstander";
+@import "@fontsource-variable/atkinson-hyperlegible-next";
+
+:root {
+  /* The table of an art room: one bright colour, white sheets, and a set of four felt-tips. */
+  --table: #ffc72e;
+  --table-deep: #f3ae00;
+  --paper: #ffffff;
+  --paper-edge: #d9d2bf;
+  --ink: #26252b;
+  --ink-soft: #57545e;
+  --red: #c81f2a;
+  --green: #157a41;
+  --green-pale: #6fdc9c;
+  --blue: #2157c4;
+  --rule: #dcd8cd;
+  --hand: "Grandstander Variable", "Comic Sans MS", cursive;
+  --text: "Atkinson Hyperlegible Next Variable", system-ui, sans-serif;
+  color-scheme: light;
+}
+* {
+  box-sizing: border-box;
+}
+/* The tape hangs over the edge of small screens. */
+html,
+body {
+  overflow-x: clip;
+}
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--table);
+  font: 1.0625rem / 1.5 var(--text);
+  -webkit-text-size-adjust: 100%;
+}
+h1,
+h2,
+h3,
+p,
+ul,
+ol,
+fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+ul,
+ol {
+  list-style: none;
+}
+h1,
+h2,
+h3 {
+  font-family: var(--hand);
+  font-weight: 800;
+  line-height: 1.06;
+  text-wrap: balance;
+}
+h2 {
+  font-size: clamp(1.6rem, 1.3rem + 1.4vw, 2.2rem);
+}
+a {
+  color: inherit;
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+  box-shadow: 0 0 0 3px var(--paper);
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0.55rem 1.35rem 0.45rem;
+  border: 0;
+  border-radius: 99px;
+  background: var(--paper);
+  font: 750 1.125rem / 1.2 var(--hand);
+  text-align: center;
+  text-decoration: none;
+}
+.button:hover:not(:disabled) {
+  background: #fff4d3;
+}
+.button.strong {
+  background: var(--ink);
+  color: var(--paper);
+}
+.button.strong:hover:not(:disabled) {
+  background: var(--blue);
+}
+.button:has(input:focus-visible) {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+.link {
+  min-height: 2rem;
+  padding: 0.25rem 0;
+  border: 0;
+  background: none;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+}
+.waiting {
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  padding: 1rem;
+}

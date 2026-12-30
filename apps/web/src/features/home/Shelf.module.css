@@ -1,0 +1,28 @@
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr));
+  gap: 1.5rem;
+  margin-top: 1.25rem;
+}
+.open {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: 750 1.125rem / 1.3 var(--hand);
+  text-align: left;
+}
+.open img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1200 / 848;
+  margin-bottom: 0.5rem;
+  object-fit: cover;
+  background: var(--paper);
+  border-radius: 3px;
+  box-shadow: 0 8px 18px -8px rgb(96 62 0 / 0.55);
+}
+.open:hover img {
+  translate: 0 -3px;
+}
