@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/zohad1/draw-a-game/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/zohad1/draw-a-game/actions/workflows/ci.yml)
 
+**Try it: [draw-a-game.vercel.app](https://draw-a-game.vercel.app)**
+
 **Four felt-tips, a sheet of paper and a photo.** Black is ground, red hurts, green is treasure, and blue is you. Take a photo, and the drawing is a game. A robot plays it first, and if it cannot be won, the robot shows where a line is missing.
 
 ![The start page: a robot plays a drawing](docs/images/home.webp)
